@@ -1,0 +1,33 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/dipanshu-mahato/url-shortener#readme",
+  "bugs": {
+    "url": "https://github.com/dipanshu-mahato/url-shortener/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dipanshu-mahato/url-shortener.git"
+  },
+  "license": "ISC",
+  "author": "https://github.com/dipanshu-mahato",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsup src/index.ts --format esm,cjs,iife --minify --treeshake",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "firebase": "^12.11.0"
+  }
+}
